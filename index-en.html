@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Osielec Cabins — Wooden Chalets in the Beskid Mountains</title>
+  <meta name="description" content="Three modern wooden cabins in Osielec, surrounded by nature. Perfect for relaxation, family holidays, or remote work in the mountains.">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root {
+      --wood: #a17952;
+      --forest: #1a2b1e;
+      --light: #f8f6f1;
+      --accent: #d4a574;
+    }
+    body {
+      font-family: 'Montserrat', sans-serif;
+      color: var(--light);
+      background-color: var(--forest);
+    }
+    .hero {
+      background-image: url('50.png');
+      background-size: cover;
+      background-position: center;
+      height: 90vh;
+      display: flex;
+      align-items: flex-end;
+      position: relative;
+    }
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(26,43,30,0.9), rgba(26,43,30,0.4));
+    }
+    .hero-content {
+      position: relative;
+      padding: 5rem;
+      z-index: 1;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- HEADER -->
+  <header class="fixed w-full z-50 bg-[#1a2b1ee6] backdrop-blur border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-6 flex justify-between items-center h-16">
+      <h1 class="text-xl font-bold tracking-wide">Osielec Cabins</h1>
+
+      <!-- NAV -->
+      <nav class="hidden md:flex gap-8 text-sm">
+        <a href="#cabins" class="hover:text-[var(--accent)]">Cabins</a>
+        <a href="#amenities" class="hover:text-[var(--accent)]">Amenities</a>
+        <a href="#surroundings" class="hover:text-[var(--accent)]">Surroundings</a>
+        <a href="#contact" class="hover:text-[var(--accent)]">Contact</a>
+      </nav>
+
+      <div class="flex items-center gap-4">
+        <!-- LANGUAGE SWITCH -->
+        <select id="lang-switch" class="bg-transparent text-white/80 text-sm border border-white/20 rounded-md px-2 py-1 cursor-pointer">
+          <option value="en">EN</option>
+          <option value="pl">PL</option>
+        </select>
+
+        <!-- BUTTON -->
+        <a href="#booking" class="hidden md:inline bg-[var(--accent)] text-black px-4 py-2 rounded-xl font-semibold hover:bg-[#e5b786]">Book Now</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-content max-w-3xl">
+      <h1 class="text-4xl sm:text-5xl font-extrabold leading-tight">
+        Wooden mountain cabins  
+        <span class="block text-[var(--accent)]">comfort, peace & nature</span>
+      </h1>
+      <p class="mt-4 text-white/80 text-lg">Relax in one of three modern wooden cabins overlooking the Beskid mountains. Perfect for family holidays, remote work, or a peaceful weekend getaway.</p>
+      <a href="#cabins" class="mt-6 inline-block bg-[var(--accent)] text-black px-6 py-3 rounded-xl font-semibold hover:bg-[#e5b786]">Explore Cabins</a>
+    </div>
+  </section>
+
+  <!-- CABINS -->
+  <section id="cabins" class="py-20 bg-[var(--forest)] border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-6">
+      <h2 class="text-3xl font-bold mb-10 text-center">Our Cabins</h2>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="rounded-2xl overflow-hidden shadow-lg">
+          <img src="54.png" alt="Mountain Cabin" class="object-cover w-full h-64">
+          <div class="p-6">
+            <h3 class="font-semibold text-lg mb-2">Mountain Cabin</h3>
+            <p class="text-white/70 text-sm">Perfect for 4 guests. Forest view, terrace, and cozy fireplace inside.</p>
+          </div>
+        </div>
+        <div class="rounded-2xl overflow-hidden shadow-lg">
+          <img src="50.png" alt="View Cabin" class="object-cover w-full h-64">
+          <div class="p-6">
+            <h3 class="font-semibold text-lg mb-2">View Cabin</h3>
+            <p class="text-white/70 text-sm">Modern glass front, fully equipped kitchen, and private sauna.</p>
+          </div>
+        </div>
+        <div class="rounded-2xl overflow-hidden shadow-lg">
+          <img src="54.png" alt="Forest Cabin" class="object-cover w-full h-64">
+          <div class="p-6">
+            <h3 class="font-semibold text-lg mb-2">Forest Cabin</h3>
+            <p class="text-white/70 text-sm">In the heart of nature, with wooden interiors and a tiled stove.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AMENITIES -->
+  <section id="amenities" class="py-20 bg-[#223628] border-t border-white/10">
+    <div class="max-w-6xl mx-auto px-6 text-center">
+      <h2 class="text-3xl font-bold mb-10">Amenities</h2>
+      <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-8">
+        <div class="rounded-xl border border-white/10 p-6">
+          <h3 class="font-semibold mb-2 text-[var(--accent)]">Fireplace & Heating</h3>
+          <p class="text-white/70 text-sm">Each cabin has a fireplace and modern heating system.</p>
+        </div>
+        <div class="rounded-xl border border-white/10 p-6">
+          <h3 class="font-semibold mb-2 text-[var(--accent)]">Sauna & Jacuzzi</h3>
+          <p class="text-white/70 text-sm">Relax after a day in the mountains — available in the View Cabin.</p>
+        </div>
+        <div class="rounded-xl border border-white/10 p-6">
+          <h3 class="font-semibold mb-2 text-[var(--accent)]">Wi-Fi & Smart TV</h3>
+          <p class="text-white/70 text-sm">Reliable internet connection and entertainment for remote work.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SURROUNDINGS -->
+  <section id="surroundings" class="py-20 bg-[var(--forest)] border-t border-white/10">
+    <div class="max-w-6xl mx-auto px-6 text-center">
+      <h2 class="text-3xl font-bold mb-10">Surroundings</h2>
+      <p class="text-white/80 mb-6">Located in Osielec — between Podhale and the Beskid Mountains. Perfect base for hiking and exploring the region.</p>
+      <ul class="text-white/70 text-sm space-y-2">
+        <li>🏔 10 km to Babia Góra</li>
+        <li>🚗 25 min to Zakopane</li>
+        <li>🚶‍♂️ Hiking & biking trails nearby</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="py-20 bg-[#1e3325] border-t border-white/10">
+    <div class="max-w-4xl mx-auto px-6 text-center">
+      <h2 class="text-3xl font-bold mb-8">Contact & Booking</h2>
+      <p class="text-white/80 mb-6">Call or email us — we respond the same day.</p>
+      <p class="text-lg">📞 +48 600 123 456</p>
+      <p class="text-lg mb-4">✉️ contact@osielec-cabins.pl</p>
+      <a href="mailto:contact@osielec-cabins.pl" class="bg-[var(--accent)] text-black px-6 py-3 rounded-xl font-semibold hover:bg-[#e5b786]">Send a Message</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="py-8 border-t border-white/10 text-center text-white/50 text-sm">
+    © <span id="year"></span> Osielec Cabins — Beskid & Podhale
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+    document.getElementById("lang-switch").addEventListener("change", (e) => {
+      if (e.target.value === "pl") {
+        window.location.href = "index.html";
+      } else {
+        window.location.href = "index-en.html";
+      }
+    });
+  </script>
+</body>
+</html>

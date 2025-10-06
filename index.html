@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title data-i18n="meta.title">Domki w Osielcu — Drewniane domki w sercu Beskidu</title>
+  <meta name="description" content="Trzy nowoczesne domki drewniane w Osielcu..." data-i18n="meta.description" />
+  <meta property="og:title" content="Domki w Osielcu — Drewniane domki w sercu Beskidu" data-i18n="meta.ogTitle" />
+  <meta property="og:description" content="Trzy nowoczesne domki drewniane w Osielcu..." data-i18n="meta.ogDescription" />
+  <meta name="theme-color" content="#1a2b1e" />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root{--forest:#1a2b1e;--forest2:#213021;--accent:#d4a574}
+    html{scroll-behavior:smooth}
+    body{font-family:'Montserrat',sans-serif;background:var(--forest);color:#f8f6f1}
+    .glass{backdrop-filter:saturate(160%) blur(8px);background:rgba(26,43,30,.7)}
+    .hero{position:relative;min-height:88vh;display:flex;align-items:flex-end}
+    .reveal{opacity:0;transform:translateY(14px);transition:.5s}
+    .reveal.in{opacity:1;transform:none}
+    .nav-link.active{color:var(--accent)}
+  </style>
+</head>
+<body>
+
+<!-- NAV -->
+<header class="fixed top-0 w-full z-50 glass border-b border-white/10">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+    <a href="#top" class="font-bold">Domki w Osielcu</a>
+    <nav class="hidden md:flex gap-8 text-sm">
+      <a href="#domki" class="nav-link hover:text-[var(--accent)]" data-i18n="nav.cabins">Domki</a>
+      <a href="#udogodnienia" class="nav-link hover:text-[var(--accent)]" data-i18n="nav.amenities">Udogodnienia</a>
+      <a href="#okolica" class="nav-link hover:text-[var(--accent)]" data-i18n="nav.surroundings">Okolica</a>
+      <a href="#kontakt" class="nav-link hover:text-[var(--accent)]" data-i18n="nav.contact">Kontakt</a>
+    </nav>
+    <div class="flex items-center gap-3">
+      <select id="lang-switch" class="bg-transparent text-white/80 text-sm border border-white/20 rounded-md px-2 py-1">
+        <option value="pl">PL</option>
+        <option value="en">EN</option>
+      </select>
+      <a href="#kontakt" class="hidden sm:inline bg-[var(--accent)] text-black px-4 py-2 rounded-xl font-semibold hover:opacity-90" data-i18n="cta.book">Rezerwuj</a>
+      <button id="menu-btn" class="md:hidden inline-flex items-center justify-center rounded-md border border-white/20 px-3 py-2" aria-label="Menu">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </div>
+  </div>
+  <div id="mobileNav" class="md:hidden hidden border-t border-white/10">
+    <div class="px-4 py-3 grid gap-3 text-sm">
+      <a href="#domki" class="nav-link" data-i18n="nav.cabins">Domki</a>
+      <a href="#udogodnienia" class="nav-link" data-i18n="nav.amenities">Udogodnienia</a>
+      <a href="#okolica" class="nav-link" data-i18n="nav.surroundings">Okolica</a>
+      <a href="#kontakt" class="nav-link" data-i18n="nav.contact">Kontakt</a>
+      <a href="#kontakt" class="rounded-lg bg-[var(--accent)] text-black font-semibold text-center py-2" data-i18n="cta.book">Rezerwuj</a>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section id="top" class="hero pt-16">
+  <!-- tło -->
+  <img src="50.png" alt="" class="absolute inset-0 w-full h-full object-cover -z-20">
+  <div class="absolute inset-0 bg-gradient-to-b from-black/40 to-[rgba(26,43,30,.95)] -z-10"></div>
+
+  <div class="mx-auto max-w-7xl px-4 sm:px-6 pb-24 z-10">
+    <h1 class="text-4xl sm:text-5xl font-extrabold leading-tight" data-i18n="hero.title">
+      Drewniane domki w górach <span class="block text-[var(--accent)]">komfort, cisza i natura</span>
+    </h1>
+    <p class="mt-4 text-white/85 max-w-3xl text-lg" data-i18n="hero.subtitle">
+      Odpocznij w jednym z trzech nowoczesnych domków z widokiem na Beskid...
+    </p>
+    <a href="#domki" class="mt-6 inline-block bg-[var(--accent)] text-black px-6 py-3 rounded-xl font-semibold hover:opacity-90" data-i18n="hero.cta">Zobacz domki</a>
+  </div>
+</section>
+
+<!-- DOMKI -->
+<section id="domki" class="py-20 border-t border-white/10 reveal">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6">
+    <h2 class="text-3xl font-bold mb-10 text-center" data-i18n="cabins.title">Nasze domki</h2>
+    <div class="grid md:grid-cols-3 gap-8">
+      <article class="rounded-2xl overflow-hidden bg-[var(--forest2)] border border-white/10">
+        <img src="54.png" class="w-full h-56 object-cover" alt="">
+        <div class="p-6">
+          <h3 class="font-semibold text-lg mb-2" data-i18n="cabins.item1.title">Domek Górski</h3>
+          <p class="text-white/70 text-sm" data-i18n="cabins.item1.desc">Idealny dla 4 osób...</p>
+        </div>
+      </article>
+      <article class="rounded-2xl overflow-hidden bg-[var(--forest2)] border border-white/10">
+        <img src="50.png" class="w-full h-56 object-cover" alt="">
+        <div class="p-6">
+          <h3 class="font-semibold text-lg mb-2" data-i18n="cabins.item2.title">Domek Widokowy</h3>
+          <p class="text-white/70 text-sm" data-i18n="cabins.item2.desc">Nowoczesny, przeszklony front...</p>
+        </div>
+      </article>
+      <article class="rounded-2xl overflow-hidden bg-[var(--forest2)] border border-white/10">
+        <img src="54.png" class="w-full h-56 object-cover" alt="">
+        <div class="p-6">
+          <h3 class="font-semibold text-lg mb-2" data-i18n="cabins.item3.title">Domek Leśny</h3>
+          <p class="text-white/70 text-sm" data-i18n="cabins.item3.desc">W sercu przyrody...</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- UDOGODNIENIA -->
+<section id="udogodnienia" class="py-20 bg-[var(--forest2)] border-t border-white/10 reveal">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6">
+    <h2 class="text-3xl font-bold mb-10 text-center" data-i18n="amenities.title">Udogodnienia</h2>
+    <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-6">
+      <div class="rounded-xl border border-white/10 p-6">
+        <h3 class="font-semibold mb-2 text-[var(--accent)]" data-i18n="amenities.a1.title">Kominek i ogrzewanie</h3>
+        <p class="text-white/70 text-sm" data-i18n="amenities.a1.desc">Każdy domek z kominkiem...</p>
+      </div>
+      <div class="rounded-xl border border-white/10 p-6">
+        <h3 class="font-semibold mb-2 text-[var(--accent)]" data-i18n="amenities.a2.title">Sauna i jacuzzi</h3>
+        <p class="text-white/70 text-sm" data-i18n="amenities.a2.desc">Relaks po dniu w górach...</p>
+      </div>
+      <div class="rounded-xl border border-white/10 p-6">
+        <h3 class="font-semibold mb-2 text-[var(--accent)]" data-i18n="amenities.a3.title">Wi-Fi i Smart TV</h3>
+        <p class="text-white/70 text-sm" data-i18n="amenities.a3.desc">Stabilne łącze i rozrywka...</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- OKOLICA -->
+<section id="okolica" class="py-20 border-t border-white/10 reveal">
+  <div class="max-w-5xl mx-auto px-4 sm:px-6 text-center">
+    <h2 class="text-3xl font-bold mb-6" data-i18n="surroundings.title">Okolica</h2>
+    <p class="text-white/80 mb-6" data-i18n="surroundings.lead">Osielec — między Podhalem a Beskidem...</p>
+    <ul class="text-white/80 space-y-2">
+      <li data-i18n="surroundings.i1">🏔 10 km do Babiej Góry</li>
+      <li data-i18n="surroundings.i2">🚗 25 min do Zakopanego</li>
+      <li data-i18n="surroundings.i3">🚶‍♂️ Szlaki piesze i rowerowe tuż obok</li>
+    </ul>
+  </div>
+</section>
+
+<!-- KONTAKT -->
+<section id="kontakt" class="py-20 bg-[var(--forest2)] border-t border-white/10 reveal">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6">
+    <div class="grid md:grid-cols-2 gap-10 items-start">
+      <div>
+        <h2 class="text-3xl font-bold mb-4" data-i18n="contact.title">Kontakt i rezerwacje</h2>
+        <p class="text-white/80 mb-6" data-i18n="contact.lead">Zadzwoń lub napisz...</p>
+        <div class="space-y-2">
+          <div>📞 <span data-i18n="contact.phoneLabel">Telefon:</span> <a href="tel:+48600123456" class="underline">+48 600 123 456</a></div>
+          <div>✉️ <span data-i18n="contact.emailLabel">E-mail:</span> <a href="mailto:kontakt@domki-osielec.pl" class="underline">kontakt@domki-osielec.pl</a></div>
+          <div>📍 <span data-i18n="contact.addrLabel">Adres:</span> Osielec, Polska</div>
+        </div>
+      </div>
+
+      <form class="rounded-2xl border border-white/10 p-6 bg-[#1b2b1f]"
+            onsubmit="event.preventDefault(); alert(document.documentElement.lang==='pl'?'Dziękujemy!':'Thank you!'); this.reset();">
+        <h3 class="font-semibold mb-4" data-i18n="contact.formTitle">Wyślij zapytanie</h3>
+        <div class="grid sm:grid-cols-2 gap-3">
+          <input required class="rounded-lg bg-white/5 border border-white/10 px-4 py-3 placeholder:text-white/40" data-i18n-placeholder="contact.f.name" placeholder="Imię i nazwisko">
+          <input required type="email" class="rounded-lg bg-white/5 border border-white/10 px-4 py-3 placeholder:text-white/40" data-i18n-placeholder="contact.f.email" placeholder="E-mail">
+        </div>
+        <div class="grid sm:grid-cols-2 gap-3 mt-3">
+          <input class="rounded-lg bg-white/5 border border-white/10 px-4 py-3 placeholder:text-white/40" data-i18n-placeholder="contact.f.phone" placeholder="Telefon">
+          <select class="rounded-lg bg-white/5 border border-white/10 px-4 py-3 text-white/80">
+            <option class="bg-[var(--forest2)]" data-i18n="contact.f.opt1">Domek Górski</option>
+            <option class="bg-[var(--forest2)]" data-i18n="contact.f.opt2">Domek Widokowy</option>
+            <option class="bg-[var(--forest2)]" data-i18n="contact.f.opt3">Domek Leśny</option>
+          </select>
+        </div>
+        <textarea rows="5" class="w-full mt-3 rounded-lg bg-white/5 border border-white/10 px-4 py-3 placeholder:text-white/40" data-i18n-placeholder="contact.f.msg" placeholder="Termin, liczba osób, pytania…"></textarea>
+        <button class="mt-4 rounded-xl bg-[var(--accent)] text-black px-6 py-3 font-semibold hover:opacity-90" data-i18n="contact.f.send">Wyślij</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer class="py-10 border-t border-white/10 text-center text-white/60 text-sm">
+  © <span id="year"></span> <span data-i18n="footer.name">Domki w Osielcu — Beskid i Podhale</span>
+</footer>
+
+<script src="script.js" defer></script>
+</body>
+</html>
